@@ -3,252 +3,80 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CodeNest - Your Home for Developer Resources</title>
+  <title>CodeNest - Developer Resource Hub</title>
   <style>
-    html {
-      scroll-behavior: smooth;
-    }
-
-    * {
-      box-sizing: border-box;
+    body {
       margin: 0;
       padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background-color: #f1f5f9;
       color: #1e293b;
-      line-height: 1.6;
+      font-family: Arial, sans-serif;
     }
 
     header {
       background-color: #0f172a;
       color: #ffffff;
+      padding: 20px;
       text-align: center;
-      padding: 3px 20px;
     }
 
-    header h1 {
-      font-size: 2.3rem;
-      margin-bottom: 6px;
-    }
-
-    header p {
-      color: #cbd5e1;
-      font-size: 1.05rem;
-    }
-
-    header nav {
+    nav {
+      margin-top: 12px;
+      padding: 8px;
       background-color: #0f172a;
-      padding: 14px 20px;
-      text-align: center;
-      position: sticky;
-     
-     
-    }
-
-    nav a {
-      color: #f8fafc;
-      text-decoration: none;
-      font-weight: 600;
-      margin: 0 12px;
-      padding: 6px 12px;
-      border-radius: 5px;
-      display: inline-block;
-      transition: background-color 0.2s;
-    }
-
-    nav a:hover {
-      background-color: #2563eb;
+      border-radius: 6px;
     }
 
     main {
-      max-width: 880px;
-      margin: 28px auto;
+      max-width: 860px;
+      margin: 24px auto;
       padding: 0 16px;
-    }
-
-    .hero {
-      background-color: #eff6ff;
-      border: 1px solid #bfdbfe;
-      text-align: center;
-      padding: 36px 24px;
-      border-radius: 10px;
-      margin-bottom: 28px;
-    }
-
-    .hero h2 {
-      color: #1e3a8a;
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    .hero p {
-      color: #334155;
-      margin-bottom: 8px;
-    }
-
-    .btn-primary {
-      display: inline-block;
-      background-color: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      padding: 10px 20px;
-      border-radius: 6px;
-      margin-top: 12px;
-      transition: background-color 0.2s;
-    }
-
-    .btn-primary:hover {
-      background-color: #1d4ed8;
     }
 
     section {
       background-color: #ffffff;
-      padding: 28px;
-      margin-bottom: 28px;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-      scroll-margin-top: 70px;
-    }
-
-    section h2 {
-      color: #0f172a;
-      font-size: 1.55rem;
-      margin-bottom: 10px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid #e2e8f0;
-    }
-
-    section > p {
-      color: #475569;
-      margin-bottom: 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      width: 1500px;
     }
 
     article {
       background-color: #f8fafc;
-      border: 1px solid #cbd5e1;
+      border: 1px solid #e2e8f0;
       border-left: 4px solid #2563eb;
       border-radius: 6px;
-      padding: 16px 20px;
-      margin-bottom: 14px;
+      padding: 14px;
+      margin: 12px 0;
     }
 
-    article h3 {
-      color: #0f172a;
-      font-size: 1.15rem;
-      margin-bottom: 6px;
-    }
-
-    article p {
-      color: #475569;
-      font-size: 0.95rem;
-      margin-bottom: 12px;
-    }
-
-    article a {
-      display: inline-block;
-      background-color: #2563eb;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 5px;
-      transition: background-color 0.2s;
-    }
-
-    article a:hover {
-      background-color: #1d4ed8;
-    }
-
-    .section-actions {
-      margin-top: 18px;
-      padding-top: 12px;
-      border-top: 1px dashed #cbd5e1;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .next-link {
+    a {
       color: #2563eb;
+      margin-right: 12px;
       text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
+      font-weight: bold;
     }
 
-    .next-link:hover {
-      text-decoration: underline;
-    }
-
-    .back-to-top {
-      color: #64748b;
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    .back-to-top:hover {
-      color: #0f172a;
-      text-decoration: underline;
+    header a, footer a {
+      color: #93c5fd;
     }
 
     footer {
       background-color: #0f172a;
       color: #cbd5e1;
+      padding: 24px;
+      margin-top: 32px;
       text-align: center;
-      padding: 32px 20px;
-      margin-top: 40px;
-    }
-
-    footer h3 {
-      color: #ffffff;
-      font-size: 1.2rem;
-      margin-bottom: 6px;
-    }
-
-    footer p {
-      margin-bottom: 12px;
-      font-size: 0.95rem;
-    }
-
-    .footer-links {
-      margin: 12px 0;
-    }
-
-    .footer-links a {
-      color: #60a5fa;
-      text-decoration: none;
-      margin: 0 10px;
-      font-weight: 500;
-    }
-
-    .footer-links a:hover {
-      text-decoration: underline;
-    }
-
-    .copyright {
-      color: #94a3b8;
-      font-size: 0.85rem;
-      margin-top: 14px;
-      margin-bottom: 0;
     }
   </style>
 </head>
 <body>
 
-  <header id="home">
-    <h1>🚀 CodeNest</h1>
+  <header id="top">
+    <h3>CodeNest</h3>
     <p>Your Home for Developer Resources</p>
     <nav>
-      <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#html">HTML</a>
       <a href="#css">CSS</a>
@@ -257,135 +85,66 @@
     </nav>
   </header>
 
-
   <main>
-
-    <section class="hero">
-      <h2>Welcome to CodeNest 👋</h2>
-      <p>Learn Web Development using simple and practical resources.</p>
-      <p>Choose a technology below and start learning.</p>
-      <a href="#html" class="btn-primary">Start Learning HTML</a>
-    </section>
-
     <section id="about">
-      <h2>About CodeNest</h2>
-      <p>CodeNest is a simple resource hub for students who are learning web development.</p>
-      <p>Explore HTML, CSS and JavaScript resources from one place.</p>
-      <div class="section-actions">
-        <a href="#home" class="back-to-top">Back to Top</a>
-      </div>
+      About CodeNest — A simple resource hub for students learning HTML, CSS, and JavaScript.<br>
+      <a href="#top">Back to Top</a>
     </section>
 
     <section id="html">
-      <h2>🌐 HTML</h2>
-      <p>HTML is used to create the structure of web pages.</p>
-
+      HTML — Structure of web pages.
       <article>
-        <h3>HTML Basics</h3>
-        <p>Learn HTML elements, headings, paragraphs, links, images, tables and forms.</p>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">Learn HTML on MDN</a>
+        HTML Basics — Elements, tags, links, and forms.
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML</a>
+        <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">W3Schools HTML</a>
       </article>
-
-      <article>
-        <h3>HTML Tutorials</h3>
-        <p>Learn HTML step by step with examples.</p>
-        <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
-      </article>
-
-      <div class="section-actions">
-        <a href="#css" class="next-link">Next: Learn CSS &rarr;</a>
-        <a href="#home" class="back-to-top">Back to Top</a>
-      </div>
+      <a href="#top">Back to Top</a>
     </section>
 
     <section id="css">
-      <h2>🎨 CSS</h2>
-      <p>CSS is used to style and design web pages.</p>
-
+      CSS — Styling and layout for web pages.
       <article>
-        <h3>CSS Basics</h3>
-        <p>Learn colors, fonts, backgrounds, borders, spacing and layouts.</p>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">Learn CSS on MDN</a>
+        CSS Basics — Colors, margins, padding, borders, and layouts.
+        <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN CSS</a>
+        <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer">W3Schools CSS</a>
       </article>
-
-      <article>
-        <h3>CSS Tutorials</h3>
-        <p>Learn CSS with practical examples and exercises.</p>
-        <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
-      </article>
-
-      <div class="section-actions">
-        <a href="#javascript" class="next-link">Next: Learn JavaScript &rarr;</a>
-        <a href="#home" class="back-to-top">Back to Top</a>
-      </div>
+      <a href="#top">Back to Top</a>
     </section>
 
     <section id="javascript">
-      <h2>⚡ JavaScript</h2>
-      <p>JavaScript is used to make web pages interactive and dynamic.</p>
-
+      JavaScript — Interactivity and dynamic behavior.
       <article>
-        <h3>JavaScript Basics</h3>
-        <p>Learn variables, operators, conditions, loops, functions and arrays.</p>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">Learn JavaScript on MDN</a>
+        JavaScript Basics — Variables, functions, events, and DOM.
+        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">MDN JavaScript</a>
+        <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">W3Schools JS</a>
       </article>
-
-      <article>
-        <h3>JavaScript Tutorials</h3>
-        <p>Learn JavaScript concepts with examples.</p>
-        <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
-      </article>
-
-      <div class="section-actions">
-        <a href="#resources" class="next-link">Explore More Resources &rarr;</a>
-        <a href="#home" class="back-to-top">Back to Top</a>
-      </div>
+      <a href="#top">Back to Top</a>
     </section>
 
     <section id="resources">
-      <h2>📚 Developer Resources</h2>
-      <p>Useful websites for learning and improving your development skills.</p>
-
+      Developer Resources
       <article>
-        <h3>MDN Web Docs</h3>
-        <p>Complete documentation for HTML, CSS and JavaScript.</p>
-        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">Open MDN</a>
+        MDN Web Docs — Documentation for web standards.
+        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">Visit MDN</a>
       </article>
-
       <article>
-        <h3>W3Schools</h3>
-        <p>Beginner-friendly tutorials and examples.</p>
-        <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">Open W3Schools</a>
+        W3Schools — Step-by-step web tutorials.
+        <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">Visit W3Schools</a>
       </article>
-
       <article>
-        <h3>GitHub</h3>
-        <p>Explore open-source projects and developer repositories.</p>
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Open GitHub</a>
+        GitHub — Code repositories and open-source projects.
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Visit GitHub</a>
       </article>
-
-      <div class="section-actions">
-        <a href="#home" class="back-to-top">Back to Top</a>
-      </div>
+      <a href="#top">Back to Top</a>
     </section>
-
   </main>
 
   <footer>
-    <h3>CodeNest - Your Home for Developer Resources</h3>
-    <p>Keep Learning. Keep Building. Keep Growing. 🚀</p>
-    <div class="footer-links">
-      <a href="#home">Home</a>
-      <a href="#html">HTML</a>
-      <a href="#css">CSS</a>
-      <a href="#javascript">JavaScript</a>
-    </div>
-    <div class="footer-links">
-      <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> |
-      <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN</a> |
-      <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a>
-    </div>
-    <p class="copyright">&copy; 2026 CodeNest. All Rights Reserved.</p>
+    CodeNest © 2026
+    <a href="#top">Back to Top</a>
+    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN</a>
+    <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">W3Schools</a>
+    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
   </footer>
 
 </body>
