@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeNest - Your Home for Developer Resources</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #0f172a;
+      color: #ffffff;
+      text-align: center;
+      padding: 36px 20px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      background-color: #1e293b;
+      padding: 14px 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 3px solid #2563eb;
+    }
+
+    nav a {
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 12px;
+      padding: 6px 12px;
+      border-radius: 5px;
+      display: inline-block;
+      transition: background-color 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+    }
+
+    main {
+      max-width: 880px;
+      margin: 28px auto;
+      padding: 0 16px;
+    }
+
+    .hero {
+      background-color: #eff6ff;
+      border: 1px solid #bfdbfe;
+      text-align: center;
+      padding: 36px 24px;
+      border-radius: 10px;
+      margin-bottom: 28px;
+    }
+
+    .hero h2 {
+      color: #1e3a8a;
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .hero p {
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-top: 12px;
+      transition: background-color 0.2s;
+    }
+
+    .btn-primary:hover {
+      background-color: #1d4ed8;
+    }
+
+    section {
+      background-color: #ffffff;
+      padding: 28px;
+      margin-bottom: 28px;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      scroll-margin-top: 70px;
+    }
+
+    section h2 {
+      color: #0f172a;
+      font-size: 1.55rem;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e2e8f0;
+    }
+
+    section > p {
+      color: #475569;
+      margin-bottom: 16px;
+    }
+
+    article {
+      background-color: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 14px;
+    }
+
+    article h3 {
+      color: #0f172a;
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+
+    article p {
+      color: #475569;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    article a {
+      display: inline-block;
+      background-color: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 5px;
+      transition: background-color 0.2s;
+    }
+
+    article a:hover {
+      background-color: #1d4ed8;
+    }
+
+    .section-actions {
+      margin-top: 18px;
+      padding-top: 12px;
+      border-top: 1px dashed #cbd5e1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .next-link {
+      color: #2563eb;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .next-link:hover {
+      text-decoration: underline;
+    }
+
+    .back-to-top {
+      color: #64748b;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .back-to-top:hover {
+      color: #0f172a;
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 32px 20px;
+      margin-top: 40px;
+    }
+
+    footer h3 {
+      color: #ffffff;
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    footer p {
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+    }
+
+    .footer-links {
+      margin: 12px 0;
+    }
+
+    .footer-links a {
+      color: #60a5fa;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .copyright {
+      color: #94a3b8;
+      font-size: 0.85rem;
+      margin-top: 14px;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="home">
+    <h1>🚀 CodeNest</h1>
+    <p>Your Home for Developer Resources</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#html">HTML</a>
