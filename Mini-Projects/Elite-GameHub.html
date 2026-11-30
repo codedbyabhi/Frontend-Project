@@ -14,6 +14,13 @@
         body{
             font-family: Arial, Helvetica, sans-serif;
         }
+        section{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 15px;
+        }
         header{
             background-color: black;
             color: white;
@@ -24,33 +31,76 @@
             padding-bottom: 14px;
             font-size: 25px;
         }
-        main{
-            background-color: gray
-        }
         .card{
-            background-color: aliceblue;
-            color: black;
-            border-radius: 20px;
+            width: 310px;
+            border: 1px solid #c5c5c5;
+            border-radius: 8px;
+            margin: 15px;
+            display: flex;
+            flex-direction: column;
+            background-color: white;
         }
         .card-img{
             width: 100%;
-            height: 100%;
+            height: 185px;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
             object-fit: cover;
-
+            object-position: center;
+            display: block;
+        }
+        .card-body{
+            padding: 20px;
+            flex: 1;
         }
         .card-title{
-            font-size: 30px;
+            font-size: 23px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+        .card-body p{
+            text-align: center;
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+        .rating{
+            text-align: center;
+            color: goldenrod;
+            margin-bottom: 14px;
+        }
+        .game-details{
+            list-style: none;
+        }
+        .game-details li{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: #333;
+        }
+        .card-footer{
+            padding: 0 20px 20px 20px;
+            text-align: center;
+        }
+        .card-footer button{
+            width: 100%;
+            padding: 12px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
         }
         footer{
             background-color: black;
             color: white;
             text-align: center;
-            margin-top: 400px;
+            margin-top: 300px;
             padding: 17px;
         }
-        
     </style>
-
 </head>
 <body>
     <header>
@@ -60,35 +110,116 @@
     <main>
         <section>
             <div class="card">
-
-            <div class="card-header">
-                <img src="./public/images/GTA VI.jpg" class="card-img">
-            </div>
-
-            <div class="card-body">
-                <div class="card-title">GTA VI</div>
-                <p>Action Adventure Game</p>
-                <div class="rating">
-                    <span class="bi bi-star-fill"></span>
-                    <span class="bi bi-star-fill"></span>
-                    <span class="bi bi-star-fill"></span>
-                    <span class="bi bi-star-fill"></span>
-                    <span class="bi bi-star-fill"></span>
+                <div class="card-header">
+                    <img src="./public/images/GTA VI.jpg" class="card-img">
                 </div>
-                <ul class="course-details">
-                    <li> Platform : PS5/XBOX/PC</li>
-                    <li> Price : ₹7499 </li>
-                    <li> Storage : 200 GB </li>
-                    <li> Mode : Single / Online</li>
-                </ul>
-            </div>
-
-            <div class="card-footer">
-                <div class="btn-buyNow">
-                    <span> Buy Now </span>
+                <div class="card-body">
+                    <div class="card-title">GTA VI</div>
+                    <p>Action Adventure Game</p>
+                    <div class="rating">
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                    </div>
+                    <ul class="game-details">
+                        <li>Platform : PC</li>
+                        <li>Price : ₹3499</li>
+                        <li>Storage : 150 GB</li>
+                        <li>Mode : Single / Online</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <div class="btn">
+                        <button>Buy Now</button>
+                    </div>
                 </div>
             </div>
-        </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="./public/images/FC 26.jpg" class="card-img">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">FC 26</div>
+                    <p>Football Simulation</p>
+                    <div class="rating">
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                    </div>
+                    <ul class="game-details">
+                        <li>Platform : PS5</li>
+                        <li>Price : ₹2999</li>
+                        <li>Storage : 90 GB</li>
+                        <li>Mode : Online</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <div class="btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="./public/images/RDR 2.jpg" class="card-img">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">RDR 2</div>
+                    <p>Open World Adventure</p>
+                    <div class="rating">
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                    </div>
+                    <ul class="game-details">
+                        <li>Platform : PC</li>
+                        <li>Price : ₹1999</li>
+                        <li>Storage : 120 GB</li>
+                        <li>Mode : Story</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <div class="btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <img src="./public/images/Minecraft.jpg" class="card-img">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Minecraft</div>
+                    <p>Sandbox Survival Game</p>
+                    <div class="rating">
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                        <span class="bi bi-star-fill"></span>
+                    </div>
+                    <ul class="game-details">
+                        <li>Platform : PC</li>
+                        <li>Price : ₹1499</li>
+                        <li>Storage : 5 GB</li>
+                        <li>Mode : Single / Multiplayer</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <div class="btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
