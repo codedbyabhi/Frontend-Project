@@ -1,11 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechStore Vendor Registration</title>
+ 
+  <style>
+     * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: rgb(203, 232, 243);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        label {
+            display: block;
+            text-align: left;
+            font-size: 13.5px;
+            font-weight: bold;
+            color: #202124;
+            margin-bottom: 6px;
+        }
+        header{
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .container {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 440px;
+            padding: 32px 36px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+            margin: 50px auto;
+        }
+        header h1 {
+            color: #0b66d0;
+            font-size: 26px;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            color: #5f6368;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .form-group {
+            margin-bottom: 16px;
+        }
+        .registration-form{
+            text-align: center;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            font-size: 14px;
+            border: 1px solid #8e918f;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        .form-group input:focus {
+            border-color: #0b66d0;
+            box-shadow: 0 0 0 3px rgba(11, 102, 208, 0.15);
+        }
+        
+
+  </style>
 </head>
 <body>
-    
+  <div class="container">
+    <header class="portal-header">
+      <h1>TECHSTORE</h1>
+      <p>Vendor Registration Portal</p>
+    </header>
+
+    <form action="#" method="post" class="registration-form">
+      <div class="form-group">
+        <label for="vendorName">Vendor Name</label>
+        <input type="text" id="vendorName" name="vendorName" placeholder="Enter Vendor Name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter Password" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Business Email</label>
+        <input type="email" id="email" name="email" placeholder="vendor@company.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="website">Company Website</label>
+        <input type="url" id="website" name="website" placeholder="https://example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="productSearch">Search Products</label>
+        <input type="text" id="productSearch" name="productSearch" list="productSuggestions" placeholder="Type to search products...">
+        <datalist id="productSuggestions">
+          <option value="Accessories">
+          <option value="Laptops & Notebooks">
+          <option value="Smartphones & Tablets">
+          <option value="Audio & Headphones">
+          <option value="Monitors & Displays">
+          <option value="Networking Gear">
+        </datalist>
+      </div>
+
+      <div class="form-group">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" value="3" min="1" max="1000" required>
+      </div>
+
+      <div class="form-group">
+        <label for="vendorId">Vendor ID</label>
+        <input type="text" id="vendorId" name="vendorId" value="TV1024" readonly>
+      </div>
+
+      <div class="form-group">
+        <label for="gstNumber">GST Number</label>
+        <input type="text" id="gstNumber" name="gstNumber" value="23ABCDE1234F1Z5" disabled>
+      </div>
+
+      <button type="submit" class="submit-btn">Register Vendor</button>
+    </form>
+  </div>
 </body>
 </html>
