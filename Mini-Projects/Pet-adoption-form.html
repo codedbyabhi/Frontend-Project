@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Paws Pet Adoption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <section class="leftside">
+            <img src="./public/images/pet adoption.jpg" alt="Man hugging a Golden Retriever" class="hero-img">
+            <h1>🐾 HAPPY PAWS</h1>
+            <p class="tagline">Find Your Forever Friend 💗</p>
+            <p class="motto">Love &bull; Care &bull; Adopt</p>
+        </section>
+
+        <section class="rightside">
+            <header class="portal-header">
+                <p>Pet Adoption Registration</p>
+            </header>
+
+            <form action="#" method="post" class="registration-form">
+                <div class="form-group">
+                    <label for="adoptorName">Adopter Name</label>
+                    <input type="text" id="adoptorName" name="adoptorName" placeholder="Enter Your Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create Password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="link">Instagram Profile</label>
+                    <input type="url" id="link" name="link" placeholder="https://instagram.com/username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="preferred">Preferred Pet</label>
+                    <input type="text" id="preferred" name="preferred" list="pet" placeholder="Search Your Pet" required>
+                    <datalist id="pet">
+                        <option value="Golden Retriever">
+                        <option value="Labrador">
+                        <option value="Rabbit">
+                        <option value="Beagle">
+                        <option value="German Shepherd">
+                        <option value="Persian Cat">
+                    </datalist>
+                </div>
+
+                <div class="form-group">
+                    <label for="homesize">Home Size (Sq.ft)</label>
+                    <input type="text" id="homesize" name="homesize" value="800" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="applicationId">Application ID</label>
+                    <input type="text" id="applicationId" name="applicationId" readonly value="ASP1121" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="applicationStatus">Application Status</label>
+                    <input type="text" id="applicationStatus" name="applicationStatus" disabled value="Pending Verification" required>
+                </div>
+
+                <button type="submit" class="adopt-btn">🐾 Adopt Now</button>
+            </form>
+        </section>
+    </div>
+    
+</body>
+</html>
