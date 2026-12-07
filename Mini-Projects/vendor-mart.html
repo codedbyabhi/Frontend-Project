@@ -36,17 +36,107 @@
     </div>
 
     <div>
-        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80" alt="Laptops" width="320" />
+        <img src="./public/images/laptop.jpg" alt="Laptops" width="320" />
         <p>Laptops</p>
     </div>
 
     <div>
-        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Headphones" width="320" />
+        <img src="./public/images/headphones.jpg" alt="Headphones" width="320" />
         <p>Headphones</p>
     </div>
     </section>
     <hr />
-    
+
+        <section id="register">
+    <h2>Vendor Registration</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+        <legend>Account Details</legend>
+
+        <p>
+            <label for="vendor-name">Vendor Name</label><br />
+            <input type="text" id="vendor-name" name="vendorName" placeholder="Enter Vendor Name" required />
+        </p>
+
+        <p>
+            <label for="password">Password</label><br />
+            <input type="password" id="password" name="password" placeholder="Enter Password" required />
+        </p>
+
+        <p>
+            <label for="business-email">Business Email</label><br />
+            <input type="email" id="business-email" name="businessEmail" placeholder="Enter Business Email" required />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Business Details</legend>
+
+        <p>
+            <label for="company-website">Company Website</label><br />
+            <input type="url" id="company-website" name="companyWebsite" placeholder="https://example.com" />
+        </p>
+
+        <p>
+            <label for="search-products">Search Products</label><br />
+            <input type="search" id="search-products" name="searchProducts" placeholder="Search Products" />
+        </p>
+
+        <p>
+            <label for="quantity">Quantity</label><br />
+            <input type="number" id="quantity" name="quantity" value="1" min="1" />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Vendor Verification</legend>
+
+        <p>
+            <label for="vendor-id">Vendor ID</label><br />
+            <input type="text" id="vendor-id" name="vendorId" value="VM1024" />
+        </p>
+
+        <p>
+            <label for="gst-number">GST Number</label><br />
+            <input type="text" id="gst-number" name="gstNumber" placeholder="23ABHIT1234N1A5" />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Additional Information</legend>
+
+        <p>
+            <label for="business-address">Business Address</label><br />
+            <textarea id="business-address" name="businessAddress" rows="4" cols="45"></textarea>
+        </p>
+
+        <p>
+            <span>Vendor Type</span><br />
+            <label><input type="radio" name="vendorType" value="Manufacturer" /> Manufacturer</label>
+            <label><input type="radio" name="vendorType" value="Supplier" /> Supplier</label>
+            <label><input type="radio" name="vendorType" value="Retailer" /> Retailer</label>
+        </p>
+        </fieldset>
+
+        <p>
+        <label><input type="checkbox" name="agreeTerms" required /> I agree to the VendorMart terms and conditions.</label>
+        </p>
+
+        <p>
+        <button type="submit">Register Vendor</button>
+        <button type="reset">Clear Form</button>
+        </p>
+    </form>
+    </section>
+    <hr />
+
 
 
 </body>
