@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VendorMart - Vendor Registration</title>
+    <style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  color: #000000;
+  background-color: #ffffff;
+}
+
+header {
+  text-align: center;
+  padding: 16px;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+header p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+header nav {
+  font-size: 14px;
+}
+
+header nav a {
+  color: #1a0dab;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #999999;
+  margin: 0;
+}
+
+#hero {
+  padding: 16px 12px 20px;
+}
+
+#hero h2 {
+  text-align: center;
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+
+#hero p {
+  text-align: center;
+  margin: 0 0 14px;
+  font-size: 13px;
+}
+
+#hero img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+}
+
+#categories {
+  padding: 14px 12px 18px;
+}
+
+#categories h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+#categories div {
+  margin-bottom: 18px;
+}
+
+#categories div:last-child {
+  margin-bottom: 0;
+}
+
+#categories img {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: 185px;
+  object-fit: cover;
+  margin-bottom: 6px;
+}
+
+#categories p {
+  margin: 0;
+  font-size: 13px;
+}
+
+#register {
+  padding: 16px 12px 20px;
+}
+
+#register h2 {
+  margin: 0 0 14px;
+  font-size: 24px;
+}
+
+fieldset {
+  border: 1px solid #888888;
+  padding: 10px 12px 12px;
+  margin: 0 0 14px;
+}
+
+legend {
+  padding: 0 4px;
+  font-size: 14px;
+}
+
+#register p {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
+#register label {
+  font-size: 13px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="search"],
+textarea {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  padding: 3px 6px;
+  border: 1px solid #767676;
+  margin-top: 4px;
+}
+
+input[type="number"] {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  width: 55px;
+  padding: 3px 6px;
+  border: 1px solid #767676;
+  margin-top: 4px;
+}
+
+textarea {
+  resize: both;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+button {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+#help {
+  padding: 14px 12px 18px;
+}
+
+#help h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+}
+
+#help p {
+  margin: 0 0 14px;
+  font-size: 13px;
+}
+
+#help a {
+  color: #1a0dab;
+}
+
+footer {
+  padding: 14px 12px 20px;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer p {
+  margin: 0 0 10px;
+}
+
+footer a {
+  color: #1a0dab;
+}
+</style>
+</head>
+<body>
+    <header>
+    <h1>VendorMart</h1>
+    <p>Online Vendor Registration Portal</p>
+    <nav>
+        <a href="#register">Register</a> |
+        <a href="#categories">Products</a> |
+        <a href="#help">Help</a>
+    </nav>
+    </header>
+    <hr />
+
+    <section id="hero">
+    <h2>Become a Vendor</h2>
+    <p>Join VendorMart and start selling your products online. Complete the registration form below.</p>
+    <img
+        src="./public/images/vendormart.jpg"
+        alt="Mini shopping cart on a laptop keyboard"
+        width="100%"/>
+    </section>
+    <hr />
+
+    <section id="categories">
+    <h2>Popular Product Categories</h2>
+
+    <div>
+        <img src="./public/images/Mobiles & Accessories.jpg" alt="Mobiles and Accessories" width="320" />
+        <p>Mobiles &amp; Accessories</p>
+    </div>
+
+    <div>
+        <img src="./public/images/laptop.jpg" alt="Laptops" width="320" />
+        <p>Laptops</p>
+    </div>
+
+    <div>
+        <img src="./public/images/headphones.jpg" alt="Headphones" width="320" />
+        <p>Headphones</p>
+    </div>
+    </section>
+    <hr />
+
+        <section id="register">
+    <h2>Vendor Registration</h2>
+
+    <form action="#" method="post">
+        <fieldset>
+        <legend>Account Details</legend>
+
+        <p>
+            <label for="vendor-name">Vendor Name</label><br />
+            <input type="text" id="vendor-name" name="vendorName" placeholder="Enter Vendor Name" required />
+        </p>
+
+        <p>
+            <label for="password">Password</label><br />
+            <input type="password" id="password" name="password" placeholder="Enter Password" required />
+        </p>
+
+        <p>
+            <label for="business-email">Business Email</label><br />
+            <input type="email" id="business-email" name="businessEmail" placeholder="Enter Business Email" required />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Business Details</legend>
+
+        <p>
+            <label for="company-website">Company Website</label><br />
+            <input type="url" id="company-website" name="companyWebsite" placeholder="https://example.com" />
+        </p>
+
+        <p>
+            <label for="search-products">Search Products</label><br />
+            <input type="search" id="search-products" name="searchProducts" placeholder="Search Products" />
+        </p>
+
+        <p>
+            <label for="quantity">Quantity</label><br />
+            <input type="number" id="quantity" name="quantity" value="1" min="1" />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Vendor Verification</legend>
+
+        <p>
+            <label for="vendor-id">Vendor ID</label><br />
+            <input type="text" id="vendor-id" name="vendorId" value="VM1024" />
+        </p>
+
+        <p>
+            <label for="gst-number">GST Number</label><br />
+            <input type="text" id="gst-number" name="gstNumber" placeholder="23ABHIT1234N1A5" />
+        </p>
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+        <legend>Additional Information</legend>
+
+        <p>
+            <label for="business-address">Business Address</label><br />
+            <textarea id="business-address" name="businessAddress" rows="4" cols="45"></textarea>
+        </p>
+
+        <p>
+            <span>Vendor Type</span><br />
+            <label><input type="radio" name="vendorType" value="Manufacturer" /> Manufacturer</label>
+            <label><input type="radio" name="vendorType" value="Supplier" /> Supplier</label>
+            <label><input type="radio" name="vendorType" value="Retailer" /> Retailer</label>
+        </p>
+        </fieldset>
+
+        <p>
+        <label><input type="checkbox" name="agreeTerms" required /> I agree to the VendorMart terms and conditions.</label>
+        </p>
+
+        <p>
+        <button type="submit">Register Vendor</button>
+        <button type="reset">Clear Form</button>
+        </p>
+    </form>
+    </section>
+    <hr />
+
+    <section id="help">
+        <h2>Need Help?</h2>
+        <p>New vendors can check our registration guidelines.</p>
+        <p><a href="https://www.google.com" rel="noopener noreferrer">Vendor Registration Guide (Google)</a></p>
+        <p><a href="mailto:support@vendormart.example.com">Contact Support</a></p>
+
+    </section>
+    <hr/>
+    <footer>
+        <p>© 2026 VendorMart. All Rights Reserved.</p>
+        <p><a href="#hero">Back to Registration</a></p>
+    </footer>
+</body>
+</html>
