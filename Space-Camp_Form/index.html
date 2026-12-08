@@ -3,15 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Space-Camp</title>
+    <link rel="stylesheet" href="./src/styles/style.css">
+
 </head>
 <body>
-    <main class="portal-container">
-        <header class="hero-banner">
-            <div class="hero-overlay">
-                <span class="mission-badge">Mission</span>
+   <div class="card">
+    <div class="hero-header">
+        <h1>🚀 SPACE CAMP</h1>
+        <p>Reach Beyond the Stars &bull; Train Like an Astronaut</p>
+    </div>
+    <div class="banner">
+        <img src="./public/images/astronot.jpg" alt="Astronaut looking into deep space">
+    </div>
+    <form class="form-container" action="#" method="POST">
+        <h2>Explorer Registration Form</h2>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="explorerName">Explorer Name</label>
+                <input type="text" id="explorerName" name="explorerName" placeholder="Enter Explorer Name" 
+                pattern="^[A-Z][a-z]{3,14}$" title="Must start with 1 uppercase letter followed by 3 to 14 
+                lowercase letter(4-15 characters total)." required>
             </div>
-        </header>
-    </main>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create Password" 
+                pattern="(?=.*[A-Z])(?=.*[0-9])(?=.*[\W])[\w\W]{8,15}" title="8-15 characters with 
+                at least 1 uppercase letter, 1 number, and 1 special character." required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input type="number" name="age" value="18" min="10" max="65" required>
+            </div>
+            <div class="form-group">
+                <label for="fitnessScore">Fitness Score</label>
+                <div class="range-wrapper">
+                    <input type="range" id="fitnessScore" name="fitnessScore" min="0" max="100" value="8">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="campData">Camp Data</label>
+                <input type="date" id="campData" name="campData" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reportingTime">Reporting Time</label>
+                <input type="time" id="reportingTime" name="reportingTime" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="missionBriefing">Mission Briefing</label>
+            <input type="datetime-local" id="missionBriefing" name="missionBriefing" required>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="suitColor">Preferred Suit Color</label>
+                <input type="color" id="suitColor" name="suitColor" value="#000000">
+            </div>
+            <div class="form-group">
+                <label for="idCard">Upload Id Card</label>
+                <input type="file" id="idCard" name="idCard" accept="image/*,.pdf" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="motivation">Why do you want to become an Astronaut ? </label>
+            <textarea id="motivation" name="motivation" rows="4" placeholder="Write your answer here..." required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="medicalFitness">Medical Fitness</label>
+            <meter id="medicalFitness" value="82" min="0" max="100" low="40" high="85" optimum="95">82%</meter>
+        </div>
+
+        <div class="form-group">
+            <label for="regPrograss">Registration Progress </label>
+            <progress id="regPrograss" value="65" max="100">65%</progress>
+        </div>
+
+        <button type="submit" class="btn-submit">🚀 Register Mission</button>
+    </form>
+   </div>
 </body>
 </html>
