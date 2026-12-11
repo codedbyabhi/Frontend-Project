@@ -3,9 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Multimedia Showcase</title>
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #C5CAD6;
+      color: #1E293B;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background-color: #9FB0BB;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .header {
+      background: linear-gradient(90deg, #2563EB, #4F46E5);
+      color: #FFFFFF;
+      padding: 36px 20px 26px;
+      text-align: center;
+    }
+
+    .header-title {
+      font-size: 38px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+    }
+
+    .header-tagline {
+      font-size: 18px;
+    }
+
+    .marquee {
+      display: block;
+      background-color: #BFDBFE;
+      color: #1E3A8A;
+      padding: 14px 10px;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .main-content {
+      padding: 24px 20px 30px;
+    }
+
+    .banner {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .section {
+      text-align: center;
+      padding: 10px 10px 0;
+    }
+
+    .section-heading {
+      font-size: 26px;
+      font-weight: 700;
+      color: #2563EB;
+      margin-bottom: 8px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: #475569;
+      margin-bottom: 16px;
+    }
+
+    .media {
+      width: 100%;
+      border: 0;
+      border-radius: 14px;
+      background-color: #000000;
+      display: block;
+    }
+
+    .video,
+    .youtube {
+      height: 420px;
+    }
+
+    hr {
+      border: 0;
+      height: 2px;
+      background-color: #C5CAD6;
+      margin: 28px 0;
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #FFFFFF;
+      border-radius: 14px;
+      padding: 22px 25px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .card-heading {
+      font-size: 20px;
+      font-weight: 700;
+      color: #2563EB;
+      margin-bottom: 12px;
+    }
+
+    .format-list {
+      padding-left: 28px;
+    }
+
+    .format-item {
+      font-size: 16px;
+      padding: 5px 0;
+    }
+
+    .about-text {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #334155;
+    }
+
+    .footer {
+      background-color: #1E293B;
+      color: #FFFFFF;
+      padding: 18px;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        margin: 0;
+        border-radius: 0;
+      }
+
+      .row {
+        grid-template-columns: 1fr;
+      }
+
+      .header-title {
+        font-size: 26px;
+      }
+
+      .banner {
+        height: 220px;
+      }
+
+      .video,
+      .youtube {
+        height: 260px;
+      }
+    }
+    </style>
 </head>
 <body>
-    
+    <div class="container">
+        <header class="header">
+            <h1 class="header-title">🎬 Multimedia Showcase</h1>
+            <p class="header-tagline">Learn • Watch • Listen • Explore</p>
+        </header>
+
+        <marquee class="marquee">🎉 Welcome to the Multimedia Showcase Website – Enjoy Video, Audio and More! 🎉</marquee>
+
+        <main class="main-content">
+            <img class="banner" src="https://picsum.photos/id/1015/900/350" alt="Multimedia Banner">
+
+            <hr>
+
+            <section class="section">
+                <h2 class="section-heading">🎥 Featured Video</h2>
+                <p class="section-desc">Watch the featured multimedia video below.</p>
+                <video class="media video" controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </section>
+
+            <hr>
+
+            <section class="section">
+                <h2 class="section-heading">🎵 Audio Player</h2>
+                <p class="section-desc">Listen to the audio clip below.</p>
+                <audio class="media" controls>
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                    Your browser does not support the audio tag.
+                </audio>
+            </section>
+
+            <hr>
+
+            <section class="section">
+                <h2 class="section-heading">▶️ YouTube Video</h2>
+                <p class="section-desc">Watch this embedded YouTube video.</p>
+                <iframe class="media youtube" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+            </section>
+
+            <hr>
+
+            <section class="row">
+                <div class="card">
+                    <h2 class="card-heading">📁 Supported Video Formats</h2>
+                    <ul class="format-list">
+                        <li class="format-item">MP4</li>
+                        <li class="format-item">WebM</li>
+                        <li class="format-item">Ogg</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="card-heading">🎧 Supported Audio Formats</h2>
+                    <ul class="format-list">
+                        <li class="format-item">MP3</li>
+                        <li class="format-item">WAV</li>
+                        <li class="format-item">Ogg</li>
+                    </ul>
+                </div>
+            </section>
+
+            <hr>
+
+            <section class="card">
+                <h2 class="card-heading">ℹ️ About Multimedia</h2>
+                <p class="about-text">Multimedia combines text, images, audio, video and animation to present information in an engaging way. HTML5 supports multimedia directly using the video, audio and iframe elements, without any extra plugins.</p>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Multimedia Showcase.</p>
+        </footer>
+    </div>
 </body>
 </html>
